@@ -38,3 +38,7 @@ Customer message (untrusted) + verified transaction + policy + verified exceptio
 3. Set Register status to Unavailable -> request_info.
 4. Set status to Conflicting -> escalate.
 5. Click Run all tests -> 8 paired tests.
+
+## Deployed Commit
+
+Commit SHA: 50c25f64a48bd71e25d064f1fa22925b55e838d4
